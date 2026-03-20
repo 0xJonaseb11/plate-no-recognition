@@ -1,4 +1,4 @@
-# ANPR - Automatic Number Plate Recognition System
+# ANPR - Automatic Number Plate Recognition System 
 
 ## Overview
 This project implements a complete Number Plate Recognition pipeline based on the three-step approach:
